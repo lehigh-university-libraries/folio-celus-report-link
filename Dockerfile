@@ -1,4 +1,4 @@
-FROM ghcr.io/lehigh-university-libraries/python3.13:main@sha256:46731c8d3efc11d8748996be972b8a163571acf5a84a714efde5ad92b0cefbc6
+FROM ghcr.io/lehigh-university-libraries/python3.13:main@sha256:a9b08d47f125c84febd07ed9a6e56d6ee0b4b89ab3f930f992df6684d568cfc1
 
 WORKDIR /app
 
